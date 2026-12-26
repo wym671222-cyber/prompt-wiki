@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 220" width="1120" height="220" role="img" aria-label="提示词百科">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#17233c" opacity=".13"/></pattern></defs>
+<rect x="4" y="4" width="1112" height="212" rx="24" fill="#ffcf56" stroke="#17233c" stroke-width="5"/>
+<path fill="url(#dots)" d="M18 16h1084v188H18z"/>
+<g stroke="#17233c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="44" y="44" width="144" height="144" rx="24" fill="#17233c"/><rect x="38" y="36" width="144" height="144" rx="24" fill="#fff9ed"/>
+<g transform="translate(58 56) scale(1.62)" stroke-width="2.6"><path fill="#19253f" d="M11 13H55Q60 13 60 19V43Q60 49 54 49H33L21 58V49H11Q6 49 6 43V19Q6 13 11 13Z"/><path fill="#70dbcd" d="M9 10H52Q57 10 57 16V40Q57 46 51 46H30L18 55V46H9Q4 46 4 40V16Q4 10 9 10Z"/><path stroke-width="3.6" d="M16 21L23 28L16 35M30 35H42"/><path fill="#fffef9" d="M49 3Q50 13 59 14Q50 15 49 25Q48 15 39 14Q48 13 49 3Z"/></g>
+<path d="M1034 36 Q1036 72 1070 74 Q1036 76 1034 112 Q1032 76 998 74 Q1032 72 1034 36Z" fill="#fffef9"/>
+<path d="M983 118 Q984 138 1002 139 Q984 141 983 160 Q981 141 962 139 Q981 138 983 118Z" fill="#71d8ca"/></g>
+<g font-family="Arial,'PingFang SC','Microsoft Yahei',sans-serif" font-weight="bold" fill="#17233c">
+<text x="222" y="59" font-size="20" letter-spacing="3">ROSS WANG   /   PERSONAL EXPLORATIONS</text>
+<text x="220" y="127" font-size="52">提示词百科</text>
+<text x="222" y="173" font-size="26">Chinese Prompt Wiki</text></g></svg>

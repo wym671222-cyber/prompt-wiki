@@ -1,0 +1,17 @@
+# 提示词百科 · Chinese Prompt Wiki
+
+> 按场景搜索、比较和复制中文 AI 提示词，覆盖写作、研究、决策和 Agent 工作流。Searchable Chinese prompt library with Markdown examples.
+
+## Documentation
+
+- [README](https://github.com/wym671222-cyber/prompt-wiki/blob/main/README.md)
+- [Agent guide](https://github.com/wym671222-cyber/prompt-wiki/blob/main/AGENTS.md)
+- [Project metadata](https://github.com/wym671222-cyber/prompt-wiki/blob/main/project.json)
+- [Live app](https://wym671222-cyber.github.io/prompt-wiki/)
+
+## Entry points
+
+- [index.html](https://github.com/wym671222-cyber/prompt-wiki/blob/main/index.html) 搜索与筛选界面
+- [catalog.json](https://github.com/wym671222-cyber/prompt-wiki/blob/main/catalog.json) 条目数组，含标题、场景、标签、正文和来源
+- [assets/entries/ambitious-prompt-quarter-decisions.md](https://github.com/wym671222-cyber/prompt-wiki/blob/main/assets/entries/ambitious-prompt-quarter-decisions.md) 季度复盘示例的正文、出处和使用说明
+- [assets/app.js](https://github.com/wym671222-cyber/prompt-wiki/blob/main/assets/app.js) 检索逻辑和条目链接参数
