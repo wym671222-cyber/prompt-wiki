@@ -1,33 +1,37 @@
-[![提示词百科 · Chinese Prompt Wiki](ross-guide/cover.svg)](https://wym671222-cyber.github.io/prompt-wiki/)
+# [![提示词百科 · Chinese Prompt Wiki · 试用场景提示词](ross-guide/cover.svg)](https://aiross.wang/apps/prompt-wiki/)
 
-# 提示词百科 · Chinese Prompt Wiki
+**[试用场景提示词 ↗](https://aiross.wang/apps/prompt-wiki/)** · [个人主页](https://aiross.wang/projects/prompt-wiki) · [GitHub 版](https://wym671222-cyber.github.io/prompt-wiki/)
 
-**[在线体验 ↗](https://wym671222-cyber.github.io/prompt-wiki/)**　·　[使用示例](#使用示例)　·　[Agent 指南](AGENTS.md)　·　[全部探索](https://wym671222-cyber.github.io/ross-explorations/)
+季度复盘会上，大家已经知道销量涨了。接下来该补库存、调预算，还是再观察一个月？这本提示词百科里，我把每条提示词和它需要的材料放在一起。带着手头的任务来，挑一条就能试。
 
-想让 AI 从一季度的材料里找出值得讨论的决策，该先交代哪些信息？这本中文提示词百科把可复制的正文、使用条件和出处放在一起，方便写作者、研究者和使用 Agent 的团队按任务选用。
+[![提示词百科界面全览](ross-guide/overview.png)](https://aiross.wang/apps/prompt-wiki/)
 
-[![提示词百科界面全览](ross-guide/overview.png)](https://wym671222-cyber.github.io/prompt-wiki/)
+左边的年末来信可以换版本，中间的卡片给出了改 PPT 的五条设计要求，右边教 Agent 复盘一次错误。先看卡片里的原文，再决定要不要复制。
 
-先选类别，再按场景缩小范围。卡片直接展示提示词，多版本条目还可以切换版本后再复制。
+## 让 AI 为自己的建议找一个反对理由
 
-## 适合做什么
+1. 搜索「季度资料」，打开「从季度资料中分析变化并提出三个决策」。 [直接打开示例 ↗](https://aiross.wang/apps/prompt-wiki/?entry=ambitious-prompt-quarter-decisions)
+2. 先用一组虚构数字试跑。上季卖出 100 件，本季 120 件，退货分别为 5 件和 18 件，两季的统计口径一致。
+3. 复制条目正文，连同数据一起交给你的 AI 工具。请它做到一点，每项决策都要写明支持它和反对它的证据。
+4. 读到「应该补库存」时，检查回答有没有同时提到销量和退货。再追问，哪一份新数据会让它改主意？
 
-| 如果你想 | 可以这样用 |
+[![提示词百科 · 让 AI 为自己的建议找一个反对理由](ross-guide/detail.png)](https://aiross.wang/apps/prompt-wiki/?entry=ambitious-prompt-quarter-decisions)
+
+下方的「使用说明」给出了一把检查答案的尺子。变化要有数据支持，原因要分清已知事实和待验证的猜测。
+
+> 这组数字里，发出的件数多了 20 件，扣掉退货却只多了 7 件。**先把这两个数算清楚**，再读 AI 对库存的建议。
+
+## 还能怎样用
+
+| 想解决的问题 | 可以从这里开始 |
 | --- | --- |
 | 只知道任务，不知道怎么提问 | 从「分析与决策」「审查与校验」等场景查找，结合摘要挑选合适的提问方式。 |
 | 想找到之前见过的一句话 | 搜索会匹配标题、摘要、标签、使用说明及不同版本的正文。 |
 | 需要引用或比较范例 | 查看条目来源与版本信息，用对应的 Markdown 文件保留出处和使用条件。 |
 
-## 使用示例
+### 复制提示词后，在哪里得到分析结果？
 
-1. 在搜索框输入「季度资料」，打开「从季度资料中分析变化并提出三个决策」。
-2. 先读「使用说明」，准备两期口径一致的示例数据、比较基准和业务背景。
-3. 点「复制提示词」，把正文和示例数据一起交给所用的 AI 工具。
-4. 逐条核对变化是否有数据支持、原因是否区分证据和假设，以及三个决策是否各有正反论据。
-
-![提示词百科操作示例](ross-guide/detail.png)
-
-季度复盘条目把任务要求和验收方法放在同一页。遇到未经核实的来源归属，页面会在条目中明确标注。
+这里负责查找和复制。把正文和脱敏后的材料一起放进你选择的 AI 工具里，再用条目下方的说明检查结果。
 
 ## 使用范围
 
@@ -35,9 +39,11 @@
 
 ## 本地预览
 
-下载本仓库并在仓库根目录执行以下命令，用浏览器打开 [本地预览](http://127.0.0.1:8080/prompt-wiki/)。
+在 macOS 或 Linux 上准备 Git 和 Python 3，复制下面整段命令，即可预览仓库里的静态页面。启动后打开 [本地预览](http://127.0.0.1:8080/prompt-wiki/)，按 `Ctrl+C` 停止。
 
 ```sh
+git clone --depth 1 https://github.com/wym671222-cyber/prompt-wiki.git
+cd prompt-wiki
 site=$(mktemp -d)
 ln -s "$PWD/." "$site/prompt-wiki"
 python3 -m http.server 8080 --bind 127.0.0.1 --directory "$site"
@@ -52,7 +58,7 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory "$site"
 - [assets/entries/ambitious-prompt-quarter-decisions.md](./assets/entries/ambitious-prompt-quarter-decisions.md)　季度复盘示例的正文、出处和使用说明
 - [assets/app.js](./assets/app.js)　检索逻辑和条目链接参数
 
-可检索的任务包括 「中文 AI 提示词百科 按场景搜索」、「季度复盘 决策 正反论证 提示词」。
+可检索的任务包括「中文 AI 提示词百科 按场景搜索」、「季度复盘 决策 正反论证 提示词」。
 
 Chinese prompt library with Markdown sources · agent workflow and decision analysis prompt examples
 
@@ -61,3 +67,5 @@ Chinese prompt library with Markdown sources · agent workflow and decision anal
 ## 来源与许可
 
 AI战略小咨询（Ross Wang）整理。季度复盘示例来自硅谷风哥整理的提示词合集，各条目另列原始出处与归属说明。
+
+**[打开「提示词百科」↗](https://aiross.wang/apps/prompt-wiki/)**　·　[个人主页](https://aiross.wang/projects/prompt-wiki)　·　[全部探索](https://wym671222-cyber.github.io/ross-explorations/)

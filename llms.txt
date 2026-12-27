@@ -7,7 +7,10 @@
 - [README](https://github.com/wym671222-cyber/prompt-wiki/blob/main/README.md)
 - [Agent guide](https://github.com/wym671222-cyber/prompt-wiki/blob/main/AGENTS.md)
 - [Project metadata](https://github.com/wym671222-cyber/prompt-wiki/blob/main/project.json)
-- [Live app](https://wym671222-cyber.github.io/prompt-wiki/)
+- [Project on aiross.wang](https://aiross.wang/projects/prompt-wiki)
+- [Live app](https://aiross.wang/apps/prompt-wiki/)
+- [Example](https://aiross.wang/apps/prompt-wiki/?entry=ambitious-prompt-quarter-decisions)
+- [GitHub Pages](https://wym671222-cyber.github.io/prompt-wiki/)
 
 ## Entry points
 

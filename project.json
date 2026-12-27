@@ -5,7 +5,11 @@
   "description": "按场景搜索、比较和复制中文 AI 提示词，覆盖写作、研究、决策和 Agent 工作流。Searchable Chinese prompt library with Markdown examples.",
   "summary": "按类别、场景或关键词查找提示词，直接阅读 Markdown 原文并一键复制。",
   "repository": "https://github.com/wym671222-cyber/prompt-wiki",
-  "homepage": "https://wym671222-cyber.github.io/prompt-wiki/",
+  "homepage": "https://aiross.wang/apps/prompt-wiki/",
+  "projectPage": "https://aiross.wang/projects/prompt-wiki",
+  "liveDemo": "https://aiross.wang/apps/prompt-wiki/",
+  "example": "https://aiross.wang/apps/prompt-wiki/?entry=ambitious-prompt-quarter-decisions",
+  "githubPages": "https://wym671222-cyber.github.io/prompt-wiki/",
   "topics": [
     "prompt-library",
     "prompt-engineering",
