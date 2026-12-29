@@ -55,11 +55,34 @@ function toUrl(state) {
 
 function matchTerms(entry, terms) {
   if (!terms.length) return true;
-  const index = [entry.title, entry.summary, entry.usage,
+  const index = [entry.title, entry.summary, entry.usage, entry.editionTerms,
     categories[entry.category], originLabels[entry.origin],
     ...entryVariants(entry).flatMap((variant) => [variant.title, variant.text]),
     ...entry.scenarios.map((id) => scenarios[id]), ...entry.tags].join(' ').normalize('NFKC').toLowerCase();
   return terms.every((term) => index.includes(term));
+}
+
+// One verified pair of public editions. Keep both direct links and their own default texts.
+function browseEditions(records, byId) {
+  const first = byId.get('personal-life-meaning');
+  const second = byId.get('life-meaning-design');
+  if (!first?.provenance || !second?.provenance || first.category !== 'growth' || second.category !== 'growth') return records;
+
+  for (const [entry, peer] of [[first, second], [second, first]]) {
+    byId.set(entry.id, {
+      ...entry,
+      sources: [...entry.sources, ...peer.sources],
+      variants: [...(entry.variants ?? []), ...entryVariants({ ...peer, personalVariants: [] })],
+    });
+  }
+  // Include both sets of local versions in search, never in public variants or attribution.
+  const card = {
+    ...byId.get(first.id),
+    scenarios: [...new Set([...first.scenarios, ...second.scenarios])],
+    editionTerms: [second.title, second.summary, second.usage, ...second.tags].join(' '),
+    personalVariants: [...(first.personalVariants ?? []), ...(second.personalVariants ?? [])],
+  };
+  return records.filter((item) => item !== second).map((item) => item === first ? card : item);
 }
 
 function browseState(state, patch = {}) {
@@ -143,7 +166,8 @@ async function start() {
   function syncPersonal(library) {
     const records = mergePersonalEntries(publicEntries, library);
     byId = new Map(records.map((entry) => [entry.id, entry]));
-    entries = records.filter((entry) => entry.prompt || entry.code || entry.personalVariants?.length);
+    entries = browseEditions(records, byId)
+      .filter((entry) => entry.prompt || entry.code || entry.personalVariants?.length);
     entries.sort((a, b) => Number(!!b.featured) - Number(!!a.featured)
       || b.date.localeCompare(a.date) || Number(!!b.preview) - Number(!!a.preview) || order.compare(a.title, b.title));
     personalIds = library.map((entry) => entry.id);
