@@ -23,6 +23,7 @@
 - [生成留给五年后自己的五个问题](./five-questions-from-future-self.md)
 - [对比维持现状与改变习惯的五年人生](./five-year-parallel-versions.md)
 - [让十年后的自己写信回应当前烦恼](./future-self-letter.md)
+- [开发新功能前调研 GitHub 同类开源项目](./github-project-research.md)
 - [分析个人恐惧、触发点与行为模式](./god-prompt-self-analysis.md)
 - [为汉语词生成隐喻解释与 SVG 卡片](./hanyu-xinjie-card.md)
 - [挖掘隐藏天赋](./hidden-talent-discovery.md)
