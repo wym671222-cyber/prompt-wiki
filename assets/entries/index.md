@@ -31,6 +31,7 @@
 - [从自己的阴影面寻找人生目标](./jung-shadow-life-purpose.md)
 - [约束编码 AI 的假设、改动范围与验证](./karpathy-four-coding-rules.md)
 - [数字生命卡兹克的 12 个常用提示词](./kazik-prompt-guide.md)
+- [用二八法则提炼主题知识并识别理解盲区](./learn-topic-80-20.md)
 - [双层解释法](./learn-two-levels.md)
 - [人生设计术](./life-design-blueprint.md)
 - [通过四阶段深度对话生成个人意义设计手册](./life-meaning-design.md)
