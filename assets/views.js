@@ -265,6 +265,9 @@ export function renderEntry(main, entry, backHref, announce, { related, collecti
   if (entry.preview) {
     const section = element('section', 'effect-section');
     section.append(element('h2', 'screen-reader-only', '效果预览'), renderPreview(entry));
+    if (['video', 'audio'].includes(entry.preview.type)) {
+      section.append(element('p', 'preview-caption', entry.preview.alt));
+    }
     main.append(section);
   }
   if (related) main.append(renderRelated(related, getEntryHref, announce));

@@ -239,6 +239,7 @@ main:has(.entry-navigation):not(:has(.entry-grid)) { max-width: 1060px; margin-i
 .detail-meta time { color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
 .detail-heading .tags { margin-top: 13px; }
 .effect-section, .detail-section { margin-top: 29px; }
+.preview-caption { margin: 12px 0 0; max-width: 68em; font-size: 15px; line-height: 1.65; color: var(--muted); }
 .detail-section { border-top: 1px solid var(--rule); padding-top: 16px; }
 .detail-section > h2 { margin-bottom: 12px; font-size: 18px; }
 .copy-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 7px 10px; margin-bottom: 11px; }
